@@ -1,0 +1,18 @@
+{
+  "name": "Yapp — less lurking, more yapping",
+  "short_name": "Yapp",
+  "description": "An open-source, real-time messenger for group chats, voice notes, polls and stories that vanish.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0b10",
+  "theme_color": "#0b0b10",
+  "categories": ["social", "communication"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

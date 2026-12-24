@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#07070c" />
+    <meta
+      name="description"
+      content="Yapp — less lurking, more yapping. An open-source, self-hosted messenger with real peer-to-peer LAN calls. Web app and Android out now; Windows, Linux and macOS are upcoming."
+    />
+    <meta property="og:title" content="Yapp — less lurking, more yapping." />
+    <meta
+      property="og:description"
+      content="Open-source group chat with real peer-to-peer LAN calls. Web app + Android out now. Windows, Linux and macOS upcoming."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Yapp — less lurking, more yapping.</title>
+    <script type="module" crossorigin src="./assets/index-DaNWEkWc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BYQd8_9n.css">
+  </head>
+  <body>
+    <!-- ░░ fixed WebGL layer ░░ -->
+    <canvas id="bg3d" class="bg3d" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"><i data-scroll-bar></i></div>
+
+    <!-- ░░ nav ░░ -->
+    <header class="nav" data-nav>
+      <a class="brand" href="#top" aria-label="Yapp — back to top">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="bm-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#D8FF3E" />
+              <stop offset="1" stop-color="#7CFFB2" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="18" fill="#0b0b10" />
+          <path d="M14 20a6 6 0 0 1 6-6h24a6 6 0 0 1 6 6v17a6 6 0 0 1-6 6H31l-9 8v-8h-2a6 6 0 0 1-6-6z" fill="url(#bm-grad)" />
+          <path d="M23 25l5 9 4-5 4 5 5-9" fill="none" stroke="#0b1f16" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="44" cy="44" r="4.5" fill="#FF5FC8" stroke="#0b0b10" stroke-width="2.5" />
+        </svg>
+        <span class="brand-name">Yapp</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#features">Features</a>
+        <a href="#calls">Calls</a>
+        <a href="#gallery">Screenshots</a>
+        <a href="#platforms">Platforms</a>
+        <a href="#selfhost">Self-host</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-ghost btn-sm" href="#platforms">Get the app</a>
+        <a class="btn btn-lime btn-sm" href="./" data-app-link>
+          Open web app
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ░░ hero ░░ -->
+      <section class="hero" data-scene="hero">
+        <div class="hero-veil" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <p class="eyebrow reveal"><i class="pulse-dot"></i> Open source · self-hosted · real-time</p>
+          <h1 class="hero-title reveal">
+            less lurking,<br />
+            <span class="grad">more yapping.</span>
+          </h1>
+          <p class="hero-lead reveal">
+            Yapp is the group chat that actually feels alive — squads, voice notes, chaotic polls, stickers, stories that
+            vanish in 24 hours, and <strong>real peer-to-peer voice &amp; video calls on your Wi-Fi</strong>.
+          </p>
+          <div class="hero-cta reveal">
+            <a class="btn btn-lime btn-lg" href="./" data-app-link>
+              Open the web app
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="./downloads/yapp-mobile.apk" download data-apk-link>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" /></svg>
+              Download for Android
+              <span class="btn-meta" data-apk-size>APK</span>
+            </a>
+          </div>
+          <ul class="hero-platforms reveal" aria-label="Platform availability">
+            <li class="is-live" data-hero-platform="web"><span class="tick" aria-hidden="true">✓</span> Web app <small>out now</small></li>
+            <li class="is-live" data-hero-platform="android"><span class="tick" aria-hidden="true">✓</span> Android <small>out now</small></li>
+            <li class="is-soon" data-hero-platform="windows"><span class="tick" aria-hidden="true">◔</span> Windows <small>upcoming</small></li>
+            <li class="is-soon" data-hero-platform="linux"><span class="tick" aria-hidden="true">◔</span> Linux <small>upcoming</small></li>
+            <li class="is-soon" data-hero-platform="macos"><span class="tick" aria-hidden="true">◔</span> macOS <small>upcoming</small></li>
+          </ul>
+        </div>
+        <p class="hero-hint" aria-hidden="true"><span class="mouse"></span> drag the bubbles · scroll to dive in</p>
+        <a class="hero-scroll" href="#features" aria-label="Scroll to features"><span></span></a>
+      </section>
+
+      <!-- ░░ ticker ░░ -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track" data-ticker>
+          <span>group chats</span><i>✦</i><span>voice notes</span><i>✦</i><span>chaotic polls</span><i>✦</i
+          ><span>stickers &amp; reactions</span><i>✦</i><span>stories that vanish</span><i>✦</i><span>yap streaks</span><i>✦</i
+          ><span>real WebRTC calls</span><i>✦</i><span>QR invites</span><i>✦</i><span>offline mode</span><i>✦</i
+          ><span>Daydream theme</span><i>✦</i>
+        </div>
+      </div>
+
+      <!-- ░░ features ░░ -->
+      <section class="section" id="features" data-scene="features">
+        <div class="section-head">
+          <p class="kicker"><span>01</span> What’s inside</p>
+          <h2>Built for the group chat<br />that never sleeps.</h2>
+          <p class="section-lead">
+            Everything you’d expect from a modern messenger, minus the bloat — running on a server you can put on your own
+            laptop.
+          </p>
+        </div>
+
+        <div class="bento">
+          <article class="tilt card card-chat span-2" data-tilt data-accent="lime">
+            <div class="card-copy">
+              <h3>Real-time everything</h3>
+              <p>Messages, reactions, votes, typing dots and presence land over a live WebSocket before your thumb leaves the screen.</p>
+            </div>
+            <div class="mini-chat" aria-hidden="true">
+              <div class="mini-bubble is-them">yooo who’s up tonight 🔥</div>
+              <div class="mini-bubble is-me">meeee. poll first?</div>
+              <div class="mini-bubble is-them"><span class="typing-dots"><i></i><i></i><i></i></span></div>
+            </div>
+          </article>
+
+          <article class="tilt card card-calls" data-tilt data-accent="pink">
+            <div class="card-copy">
+              <h3>Real peer-to-peer calls</h3>
+              <p>Voice and video straight between devices over WebRTC. No STUN, no TURN, no relay — media stays on your Wi-Fi.</p>
+            </div>
+            <div class="mini-call" aria-hidden="true">
+              <span class="call-pill"><i class="rec-dot"></i> Live · peer-to-peer</span>
+              <span class="call-timer">02:14</span>
+            </div>
+          </article>
+
+          <article class="tilt card card-streak" data-tilt data-accent="amber">
+            <div class="card-copy">
+              <h3>Yap streak</h3>
+              <p>Keep the chat alive, keep the flame. Your streak counts the days you didn’t lurk.</p>
+            </div>
+            <div class="streak" aria-hidden="true"><strong>14</strong><span>day streak</span><i class="flame">🔥</i></div>
+          </article>
+
+          <article class="tilt card card-stories" data-tilt data-accent="violet">
+            <div class="card-copy">
+              <h3>Stories that vanish</h3>
+              <p>Drop a thought, a photo-less hot take or a moment. It’s gone in 24 hours — no archive, no regrets.</p>
+            </div>
+            <div class="story-ring" aria-hidden="true"><span>24h</span></div>
+          </article>
+
+          <article class="tilt card card-polls" data-tilt data-accent="mint">
+            <div class="card-copy">
+              <h3>Chaotic polls</h3>
+              <p>Settle the group’s biggest debates with live results everyone sees at once.</p>
+            </div>
+            <div class="poll" aria-hidden="true">
+              <p>pizza or tacos? 🌮</p>
+              <div class="poll-row"><span style="--w: 64%">pizza</span><b>64%</b></div>
+              <div class="poll-row is-win"><span style="--w: 36%">tacos</span><b>36%</b></div>
+            </div>
+          </article>
+
+          <article class="tilt card card-voice" data-tilt data-accent="lime">
+            <div class="card-copy">
+              <h3>Voice notes &amp; stickers</h3>
+              <p>Hold to yap when typing is too slow. Reply with a sticker when words are too much.</p>
+            </div>
+            <div class="voice" aria-hidden="true">
+              <span class="voice-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></span>
+              <span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="voice-time">0:12</span>
+            </div>
+          </article>
+
+          <article class="tilt card card-offline" data-tilt data-accent="sky">
+            <div class="card-copy">
+              <h3>Offline mode</h3>
+              <p>One switch turns voice notes and calls off for the whole server. Text, polls and stories keep going. No computer? On-device Offline saves chats right on the phone.</p>
+            </div>
+            <div class="offline-demo" aria-hidden="true">
+              <span class="toggle"><i></i></span>
+              <span class="offline-chip">Offline mode on</span>
+            </div>
+          </article>
+
+          <article class="tilt card card-themes span-2" data-tilt data-accent="duo">
+            <div class="card-copy">
+              <h3>After Hours or Daydream — your call</h3>
+              <p>Neon-on-ink for the night owls, soft lime-and-cream for the daylight yappers. Flip themes with a cross-fade, and every animation respects <code>prefers-reduced-motion</code>.</p>
+            </div>
+            <div class="theme-split" aria-hidden="true">
+              <div class="theme-half is-dark"><i></i><i></i><i></i></div>
+              <div class="theme-half is-light"><i></i><i></i><i></i></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ░░ calls ░░ -->
+      <section class="section calls" id="calls" data-scene="calls">
+        <div class="section-head">
+          <p class="kicker"><span>02</span> Calls</p>
+          <h2>Calls that stay<br /><span class="grad-warm">on your Wi-Fi.</span></h2>
+          <p class="section-lead">
+            Not a demo overlay — real WebRTC. Yapp’s server only passes the ring and the handshake along its WebSocket;
+            audio and video fly directly between your devices.
+          </p>
+        </div>
+
+        <div class="calls-grid">
+          <ul class="check-list">
+            <li>
+              <span class="check" aria-hidden="true">✓</span>
+              <div><strong>Peer-to-peer voice &amp; video.</strong> Each pair of participants gets its own encrypted WebRTC connection; tracks stop the moment a call ends.</div>
+            </li>
+            <li>
+              <span class="check" aria-hidden="true">✓</span>
+              <div><strong>Group calls as a mesh.</strong> Ring a DM or a whole squad — everyone who accepts joins in. No bridge, no media server.</div>
+            </li>
+            <li>
+              <span class="check" aria-hidden="true">✓</span>
+              <div><strong>Mute, camera, ringtone, live timer.</strong> Camera blocked or missing? The call keeps going as voice and tells you why.</div>
+            </li>
+            <li>
+              <span class="check" aria-hidden="true">✓</span>
+              <div><strong>Works with no internet.</strong> No STUN/TURN means a hotspot with zero bars is enough. <code>YAPP_TLS=1 npm start</code> adds HTTPS so phone browsers hand over the mic and camera.</div>
+            </li>
+            <li>
+              <span class="check" aria-hidden="true">✓</span>
+              <div><strong>One QR, whole squad invited.</strong> The host prints a LAN invite link and terminal QR at startup; the in-app invite card has its own scannable code and copy button.</div>
+            </li>
+          </ul>
+
+          <div class="calls-stage" data-tilt data-tilt-max="7">
+            <figure class="shot shot-main">
+              <img src="./shots/call-video-live.png" alt="Live peer-to-peer video call in Yapp showing a remote video tile and a mirrored self preview" width="1440" height="900" loading="lazy" decoding="async" />
+              <figcaption>Live video call · 640×480 both ways</figcaption>
+            </figure>
+            <figure class="shot shot-side">
+              <img src="./shots/call-incoming.png" alt="Incoming call screen in Yapp with Accept and Decline buttons" width="1440" height="900" loading="lazy" decoding="async" />
+              <figcaption>Incoming ring</figcaption>
+            </figure>
+            <figure class="phone phone-call">
+              <img src="./shots/call-live-mobile.png" alt="Live voice call on a 390 pixel phone screen with mute, camera and end buttons" width="390" height="844" loading="lazy" decoding="async" />
+            </figure>
+            <span class="float-tag tag-a" aria-hidden="true">DTLS-SRTP in transit</span>
+            <span class="float-tag tag-b" aria-hidden="true">LAN only · no TURN</span>
+          </div>
+        </div>
+
+        <div class="invite-strip">
+          <figure class="invite-shot">
+            <img src="./shots/invite-card.png" alt="Invite your squad card with a QR code, the LAN address and a copy link button" width="1440" height="900" loading="lazy" decoding="async" />
+          </figure>
+          <div class="invite-copy">
+            <p class="kicker"><span>✦</span> Invite by QR</p>
+            <h3>“What’s the link?”<br />Just scan.</h3>
+            <p>
+              <strong>Me → Invite your squad</strong> shows a scannable QR for your server’s LAN address, the address itself with a
+              one-tap copy, and a picker when your laptop has more than one network. Join links like
+              <code>?server=https://192.168.1.8:8787</code> are saved automatically when someone opens them.
+            </p>
+            <figure class="invite-phone">
+              <img src="./shots/invite-mobile.png" alt="Invite QR card in the light Daydream theme on a phone screen" width="390" height="844" loading="lazy" decoding="async" />
+              <figcaption>Invite card in Daydream (light) theme</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ░░ gallery ░░ -->
+      <section class="section gallery-section" id="gallery" data-scene="gallery">
+        <div class="section-head">
+          <p class="kicker"><span>03</span> Screenshots</p>
+          <h2>Peek the app.</h2>
+          <p class="section-lead">
+            Every frame below is a real capture from the running Yapp app — desktop 1440 × 900 and phone 390 × 844. No mockups,
+            no renders. Drag, swipe or use ← → to flip through all <span data-shot-count>15</span>.
+          </p>
+        </div>
+
+        <div class="coverflow" data-gallery tabindex="0" role="group" aria-roledescription="carousel" aria-label="Yapp screenshots">
+          <div class="coverflow-stage" data-gallery-stage></div>
+          <button class="cf-btn cf-prev" type="button" data-gallery-prev aria-label="Previous screenshot">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+          </button>
+          <button class="cf-btn cf-next" type="button" data-gallery-next aria-label="Next screenshot">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+          </button>
+        </div>
+
+        <div class="cf-meta">
+          <div class="cf-caption" data-gallery-caption aria-live="polite"></div>
+          <div class="cf-dots" data-gallery-dots role="tablist" aria-label="Choose screenshot"></div>
+        </div>
+      </section>
+
+      <!-- ░░ platforms ░░ -->
+      <section class="section platforms" id="platforms" data-scene="platforms">
+        <div class="section-head">
+          <p class="kicker"><span>04</span> Platforms</p>
+          <h2>Yapp where you already are.</h2>
+          <p class="section-lead">
+            Two platforms are ready to use today. Three more are on the workbench — clearly marked, with no fake download
+            buttons.
+          </p>
+        </div>
+
+        <div class="platform-grid">
+          <article class="plat is-ready plat-wide" data-platform="web" data-status="available">
+            <div class="plat-top">
+              <span class="plat-icon plat-icon-web" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" /></svg>
+              </span>
+              <span class="badge badge-live"><i></i> Available now</span>
+            </div>
+            <h3>Web app</h3>
+            <p class="plat-sub">Any modern browser · installable PWA</p>
+            <p class="plat-copy">
+              The full Yapp experience — chats, calls, stories, polls and invite QR. Add it to your home screen or desktop
+              dock and it behaves like a native app. Works on Wi-Fi from any phone browser too (HTTPS for mic &amp; camera).
+            </p>
+            <ul class="plat-facts">
+              <li>Chrome, Edge, Firefox, Safari</li>
+              <li>Installable PWA</li>
+              <li>Hosted by your own <code>npm start</code></li>
+            </ul>
+            <div class="plat-actions">
+              <a class="btn btn-lime" href="./" data-app-link>
+                Open the web app
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="plat is-ready plat-wide" data-platform="android" data-status="available">
+            <div class="plat-top">
+              <span class="plat-icon plat-icon-android" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.6" /><path d="M10.5 18.5h3" /></svg>
+              </span>
+              <span class="badge badge-live"><i></i> Available now</span>
+            </div>
+            <h3>Android</h3>
+            <p class="plat-sub">Sideload APK · <span data-apk-size>APK</span> · Android 7.0+ (API 24)</p>
+            <p class="plat-copy">
+              A featherweight WebView shell around the same Yapp UI, package <code>app.yapp.mobile</code>. Paste your server
+              address once, sign in, and yap. Asks only for internet, microphone and camera — nothing else.
+            </p>
+            <ul class="plat-facts">
+              <li>Debug-signed sideload build</li>
+              <li>Voice notes + voice/video calls</li>
+              <li>No QR scanner — paste the invite link</li>
+            </ul>
+            <div class="plat-actions">
+              <a class="btn btn-lime" href="./downloads/yapp-mobile.apk" download data-apk-link>
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" /></svg>
+                Download APK
+              </a>
+              <span class="plat-sha" title="SHA-256 of the APK" data-apk-sha>SHA-256 on file</span>
+            </div>
+          </article>
+
+          <article class="plat is-soon" data-platform="windows" data-status="upcoming">
+            <div class="plat-top">
+              <span class="plat-icon plat-icon-windows" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7.5" height="7.5" rx="1.2" /><rect x="13" y="3.5" width="7.5" height="7.5" rx="1.2" /><rect x="3.5" y="13" width="7.5" height="7.5" rx="1.2" /><rect x="13" y="13" width="7.5" height="7.5" rx="1.2" /></svg>
+              </span>
+              <span class="badge badge-soon"><i></i> Upcoming</span>
+            </div>
+            <h3>Windows</h3>
+            <p class="plat-sub">Desktop app · in the works</p>
+            <p class="plat-copy">
+              A proper desktop window for your PC — notifications, hotkeys and the same Yapp server you already host. Planned,
+              not built yet.
+            </p>
+            <div class="plat-actions">
+              <span class="btn btn-soon" aria-disabled="true">Coming soon</span>
+            </div>
+          </article>
+
+          <article class="plat is-soon" data-platform="linux" data-status="upcoming">
+            <div class="plat-top">
+              <span class="plat-icon plat-icon-linux" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.4" /><path d="M7 9.5l3 2.8-3 2.8M12.5 15h4.5" /></svg>
+              </span>
+              <span class="badge badge-soon"><i></i> Upcoming</span>
+            </div>
+            <h3>Linux</h3>
+            <p class="plat-sub">Desktop app · in the works</p>
+            <p class="plat-copy">
+              For the people who already host everything else on Linux. A native build is on the roadmap for the same
+              self-hosted stack.
+            </p>
+            <div class="plat-actions">
+              <span class="btn btn-soon" aria-disabled="true">Coming soon</span>
+            </div>
+          </article>
+
+          <article class="plat is-soon" data-platform="macos" data-status="upcoming">
+            <div class="plat-top">
+              <span class="plat-icon plat-icon-macos" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.5" rx="2.2" /><path d="M8.5 20h7M12 16.5V20" /></svg>
+              </span>
+              <span class="badge badge-soon"><i></i> Upcoming</span>
+            </div>
+            <h3>macOS</h3>
+            <p class="plat-sub">Desktop app · in the works</p>
+            <p class="plat-copy">
+              A menu-bar companion for the group chat on your Mac, so the squad is always one click away. Planned, not built
+              yet.
+            </p>
+            <div class="plat-actions">
+              <span class="btn btn-soon" aria-disabled="true">Coming soon</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="plat-foot">
+          <strong>Upcoming means not built yet.</strong> There are no Windows, Linux or macOS downloads on this page until
+          there is something real to install. Web and Android are the two available platforms today.
+        </p>
+      </section>
+
+      <!-- ░░ self-host ░░ -->
+      <section class="section host" id="selfhost" data-scene="host">
+        <div class="section-head">
+          <p class="kicker"><span>05</span> Self-host</p>
+          <h2>Your server. Your data.<br />One command.</h2>
+          <p class="section-lead">
+            Yapp is a single Node process: Express API, WebSocket hub, SQLite database and the static front ends. No Docker,
+            no Redis, no cloud account.
+          </p>
+        </div>
+
+        <div class="host-grid">
+          <div class="terminal" data-terminal>
+            <div class="terminal-bar">
+              <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="terminal-title">yapp — zsh</span>
+              <button class="copy-btn" type="button" data-copy>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.2" /><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15" /></svg>
+                <span data-copy-label>Copy</span>
+              </button>
+            </div>
+            <pre class="terminal-body" data-terminal-text><span class="c-p">$</span> npm install
+<span class="c-p">$</span> npm run build
+<span class="c-p">$</span> npm start              <span class="c-c"># web app → http://localhost:8787</span>
+<span class="c-p">$</span> YAPP_TLS=1 npm start    <span class="c-c"># HTTPS + LAN invite QR for phones</span>
+<span class="c-p">$</span> npm run site           <span class="c-c"># build this 3D site → preview on :5174</span>
+<span class="c-p">$</span> npm run check          <span class="c-c"># typecheck + server test suite</span></pre>
+            <p class="terminal-out"><span class="c-g">▸</span> Yapp server listening on http://localhost:8787<br /><span class="c-g">▸</span> Invite link for your squad: http://192.168.1.8:8787 <span class="c-c"># + terminal QR</span></p>
+          </div>
+
+          <ul class="host-points">
+            <li>
+              <span class="host-num">01</span>
+              <div><strong>Node 22+ and SQLite.</strong> Data lives in one git-ignored <code>server/data/yapp.db</code> file. Back it up, move it, delete it — it’s yours.</div>
+            </li>
+            <li>
+              <span class="host-num">02</span>
+              <div><strong>Snapshot up and running.</strong> Demo accounts (Maya, Zane, Ivy, Theo, Nova · PIN <code>1234</code>) seed on first start so you can try calls between two browser windows right away.</div>
+            </li>
+            <li>
+              <span class="host-num">03</span>
+              <div><strong>Security, stated plainly.</strong> No end-to-end encryption for chats. Call media is DTLS-SRTP between peers. Plain HTTP unless you turn on <code>YAPP_TLS=1</code> (self-signed) or put a reverse proxy in front.</div>
+            </li>
+            <li>
+              <span class="host-num">04</span>
+              <div><strong>MIT licensed, original code.</strong> No WhatsApp code, assets or branding — just an honest self-hosted messenger.</div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ░░ straight answers ░░ -->
+      <section class="section faq" id="faq" data-scene="faq">
+        <div class="section-head">
+          <p class="kicker"><span>06</span> Straight answers</p>
+          <h2>Before you ask.</h2>
+        </div>
+        <div class="faq-grid">
+          <details open>
+            <summary>Is Yapp end-to-end encrypted?<span class="plus" aria-hidden="true"></span></summary>
+            <p>No — and it doesn’t pretend to be. Messages and voice notes are stored in plaintext in SQLite on your server, and transport is plain HTTP/WS unless you enable <code>YAPP_TLS=1</code> or use a reverse proxy. Call <em>media</em> is WebRTC (DTLS-SRTP, peer-to-peer, never through the server), but Yapp doesn’t verify fingerprints on top.</p>
+          </details>
+          <details>
+            <summary>Do calls work over the internet?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Not yet. There are no STUN or TURN servers, so both people need to be on the same Wi-Fi or hotspot (and the network must allow device-to-device traffic). That’s also what makes calls work with zero internet.</p>
+          </details>
+          <details>
+            <summary>Why can’t my phone do voice notes or calls?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Browsers only give a page the microphone and camera over HTTPS (or localhost). Start the host with <code>YAPP_TLS=1 npm start</code>, accept the self-signed certificate warning once, and use the <code>https://</code> invite link. The Android APK loads its UI from local assets, so it isn’t blocked by the page’s HTTP origin.</p>
+          </details>
+          <details>
+            <summary>When do Windows, Linux and macOS arrive?<span class="plus" aria-hidden="true"></span></summary>
+            <p>They’re upcoming and there’s no promised date. The Web app and the Android APK are the two available platforms today. Until desktop builds exist, the web app works in any modern desktop browser.</p>
+          </details>
+          <details>
+            <summary>What does Offline mode actually do?<span class="plus" aria-hidden="true"></span></summary>
+            <p>There are two flavours. <strong>Server Offline mode</strong> is a server-wide voice/call switch, not a network firewall: with it on, voice notes and calls are refused, call buttons disappear, and live calls end immediately, while text, stickers, polls, reactions and stories keep working. <strong>Offline on this device</strong> (in the Android app or any browser, under Connection) needs no computer or Wi-Fi at all: chats, polls, reactions, stories and your profile are stored on the phone and voice notes and calls stay off. It is a single-phone space — talking to other people still needs one host running Yapp on the same network.</p>
+          </details>
+          <details>
+            <summary>Is there an official app store listing?<span class="plus" aria-hidden="true"></span></summary>
+            <p>No. Android is a debug-signed sideload APK (~473 KB) you install yourself. You may need to allow “install unknown apps” for your browser or file manager.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- ░░ final CTA ░░ -->
+      <section class="finale" data-scene="finale">
+        <div class="finale-glow" aria-hidden="true"></div>
+        <p class="kicker center"><span>✦</span> Your group chat is waiting</p>
+        <h2 class="finale-title">stop lurking.<br /><span class="grad">start yapping.</span></h2>
+        <div class="hero-cta center">
+          <a class="btn btn-lime btn-lg" href="./" data-app-link>
+            Open the web app
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="./downloads/yapp-mobile.apk" download data-apk-link>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" /></svg>
+            Get the Android app
+          </a>
+        </div>
+        <p class="finale-soon">Web &amp; Android available now · <strong>Windows · Linux · macOS upcoming</strong></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <span class="brand-name">Yapp</span>
+        <p>less lurking, more yapping.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#features">Features</a>
+        <a href="#calls">Calls</a>
+        <a href="#gallery">Screenshots</a>
+        <a href="#platforms">Platforms</a>
+        <a href="#selfhost">Self-host</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <p class="footer-fine">
+        Open source under the MIT licence · Screenshots are real captures from the running app ·
+        Built with three.js. Not affiliated with WhatsApp or Meta.
+      </p>
+    </footer>
+
+    <noscript>
+      <p style="padding: 24px; text-align: center">Yapp’s 3D bits need JavaScript — the screenshots and links still work below.</p>
+    </noscript>
+  </body>
+</html>
