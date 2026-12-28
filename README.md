@@ -36,6 +36,8 @@ Pasting YouTube or Instagram links into Reels needs no setup. Showing **your own
 
 Tokens are handed to the browser once, kept on the device (browser local storage), and passed to the server only for the individual refresh or feed request — they are never written to the database. Without credentials the server logs that the connect option is off and the Reels tab says so. Reels (and these connects) live in the Node server from the source tree; the phone-hosted server built into the Android app does not implement them yet.
 
+Google only accepts `https://` redirect URIs (plus `http://localhost`), and Meta requires `https://`, so the server has to be reachable on a public HTTPS address (a tunnel or reverse proxy with a real certificate) for either sign-in to complete. Start it with `YAPP_PUBLIC_URL=https://your-address` and register the matching callback addresses above.
+
 The source code is not in this repository, so these variables only apply if you are running the server from the source tree.
 
 ## About the source
