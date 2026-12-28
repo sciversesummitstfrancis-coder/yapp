@@ -6,18 +6,18 @@
     <meta name="theme-color" content="#07070c" />
     <meta
       name="description"
-      content="Yapp — less lurking, more yapping. An open-source, self-hosted messenger with real peer-to-peer LAN calls. Web app and Android out now; Windows, Linux and macOS are upcoming."
+      content="Yapp — less lurking, more yapping. An open-source, self-hosted messenger with end-to-end encrypted chats, photos and video, custom stickers, built-in games, real peer-to-peer LAN calls, and an Android app that can host the server on the phone itself. Web app and Android out now; Windows, Linux and macOS are upcoming."
     />
     <meta property="og:title" content="Yapp — less lurking, more yapping." />
     <meta
       property="og:description"
-      content="Open-source group chat with real peer-to-peer LAN calls. Web app + Android out now. Windows, Linux and macOS upcoming."
+      content="Open-source group chat with end-to-end encryption, photos, video, stickers, games and real peer-to-peer LAN calls — host it on a laptop or on your Android phone."
     />
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <title>Yapp — less lurking, more yapping.</title>
-    <script type="module" crossorigin src="./assets/index-DaNWEkWc.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BYQd8_9n.css">
+    <script type="module" crossorigin src="./assets/index-CbHzeepQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BGhv8pL7.css">
   </head>
   <body>
     <!-- ░░ fixed WebGL layer ░░ -->
@@ -69,8 +69,10 @@
             <span class="grad">more yapping.</span>
           </h1>
           <p class="hero-lead reveal">
-            Yapp is the group chat that actually feels alive — squads, voice notes, chaotic polls, stickers, stories that
-            vanish in 24 hours, and <strong>real peer-to-peer voice &amp; video calls on your Wi-Fi</strong>.
+            Yapp is the group chat that actually feels alive — squads, <strong>end-to-end encrypted</strong> messages, photos
+            and video, stickers you make yourself, built-in games, voice notes, chaotic polls, stories that vanish in 24 hours,
+            and <strong>real peer-to-peer voice &amp; video calls on your Wi-Fi</strong>. No demo logins: sign up with a handle
+            and a PIN — or host the whole server <strong>on your Android phone</strong>, no laptop needed.
           </p>
           <div class="hero-cta reveal">
             <a class="btn btn-lime btn-lg" href="./" data-app-link>
@@ -98,10 +100,11 @@
       <!-- ░░ ticker ░░ -->
       <div class="ticker" aria-hidden="true">
         <div class="ticker-track" data-ticker>
-          <span>group chats</span><i>✦</i><span>voice notes</span><i>✦</i><span>chaotic polls</span><i>✦</i
-          ><span>stickers &amp; reactions</span><i>✦</i><span>stories that vanish</span><i>✦</i><span>yap streaks</span><i>✦</i
-          ><span>real WebRTC calls</span><i>✦</i><span>QR invites</span><i>✦</i><span>offline mode</span><i>✦</i
-          ><span>Daydream theme</span><i>✦</i>
+          <span>group chats</span><i>✦</i><span>end-to-end encrypted</span><i>✦</i><span>photos &amp; video</span><i>✦</i
+          ><span>voice notes</span><i>✦</i><span>chaotic polls</span><i>✦</i><span>custom stickers</span><i>✦</i
+          ><span>Tic-Tac-Toe &amp; Connect Four</span><i>✦</i><span>stories that vanish</span><i>✦</i><span>yap streaks</span><i>✦</i
+          ><span>real WebRTC calls</span><i>✦</i><span>QR invites</span><i>✦</i><span>server on your phone</span><i>✦</i
+          ><span>offline mode</span><i>✦</i><span>Daydream theme</span><i>✦</i>
         </div>
       </div>
 
@@ -111,8 +114,8 @@
           <p class="kicker"><span>01</span> What’s inside</p>
           <h2>Built for the group chat<br />that never sleeps.</h2>
           <p class="section-lead">
-            Everything you’d expect from a modern messenger, minus the bloat — running on a server you can put on your own
-            laptop.
+            Everything you’d expect from a modern messenger, minus the bloat — running on a server you put on your own
+            laptop or directly on an Android phone. Every account is one you created yourself: there are no demo logins.
           </p>
         </div>
 
@@ -148,6 +151,40 @@
             <div class="streak" aria-hidden="true"><strong>14</strong><span>day streak</span><i class="flame">🔥</i></div>
           </article>
 
+          <article class="tilt card card-e2ee span-2" data-tilt data-accent="mint">
+            <div class="card-copy">
+              <h3>End-to-end encrypted by default</h3>
+              <p>Text, polls, photos, videos and stickers in DMs and squads are locked on your device with AES-256-GCM and P-256 keys before they reach the server. The server only ever stores ciphertext — and <code>Me</code> tells you exactly what is and isn’t covered.</p>
+            </div>
+            <div class="mini-chat" aria-hidden="true">
+              <div class="mini-bubble is-them">🔒 9f3a · c1e0 · 7b2d</div>
+              <div class="mini-bubble is-me">unlocked on your device ✓</div>
+            </div>
+          </article>
+
+          <article class="tilt card card-media" data-tilt data-accent="pink">
+            <div class="card-copy">
+              <h3>Photos &amp; video</h3>
+              <p>Send photos and clips from the composer. Bytes are encrypted on the device before upload; photos open full-screen and videos play inline.</p>
+            </div>
+            <div class="mini-media" aria-hidden="true">
+              <span class="media-chip is-photo">photo · 1280×854</span>
+              <span class="media-chip is-video">▶ video · 0:06</span>
+            </div>
+          </article>
+
+          <article class="tilt card card-games" data-tilt data-accent="amber">
+            <div class="card-copy">
+              <h3>Games in the chat</h3>
+              <p>Tic-Tac-Toe and Connect Four inside any DM or squad. The server validates every move; rematch in one tap.</p>
+            </div>
+            <div class="mini-game" aria-hidden="true">
+              <span class="is-x">✕</span><span class="is-o">○</span><span></span>
+              <span class="is-o">○</span><span class="is-x">✕</span><span></span>
+              <span></span><span></span><span class="is-x is-win">✕</span>
+            </div>
+          </article>
+
           <article class="tilt card card-stories" data-tilt data-accent="violet">
             <div class="card-copy">
               <h3>Stories that vanish</h3>
@@ -170,8 +207,8 @@
 
           <article class="tilt card card-voice" data-tilt data-accent="lime">
             <div class="card-copy">
-              <h3>Voice notes &amp; stickers</h3>
-              <p>Hold to yap when typing is too slow. Reply with a sticker when words are too much.</p>
+              <h3>Voice notes &amp; custom stickers</h3>
+              <p>Hold to yap when typing is too slow. Or open the sticker maker, cut a photo’s background out on your phone, caption it and send it as your own sticker. Voice notes are server-stored, not end-to-end encrypted.</p>
             </div>
             <div class="voice" aria-hidden="true">
               <span class="voice-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></span>
@@ -182,12 +219,34 @@
 
           <article class="tilt card card-offline" data-tilt data-accent="sky">
             <div class="card-copy">
-              <h3>Offline mode</h3>
-              <p>One switch turns voice notes and calls off for the whole server. Text, polls and stories keep going. No computer? On-device Offline saves chats right on the phone.</p>
+              <h3>Server Offline mode</h3>
+              <p>For Wi-Fi and hotspot hangouts with no internet: one switch turns voice notes and calls off for the whole server while text, photos, polls, games, stories and encryption keep going.</p>
             </div>
             <div class="offline-demo" aria-hidden="true">
               <span class="toggle"><i></i></span>
               <span class="offline-chip">Offline mode on</span>
+            </div>
+          </article>
+
+          <article class="tilt card card-host" data-tilt data-accent="sky">
+            <div class="card-copy">
+              <h3>Server on your phone</h3>
+              <p>The Android app hosts Yapp itself — no laptop. Friends on the same Wi-Fi or hotspot just open the address; it keeps running with the screen off.</p>
+            </div>
+            <div class="mini-host" aria-hidden="true">
+              <span class="host-pill"><i class="rec-dot host-dot"></i> server on this phone</span>
+              <code>http://192.168.1.20:8790</code>
+            </div>
+          </article>
+
+          <article class="tilt card card-local" data-tilt data-accent="violet">
+            <div class="card-copy">
+              <h3>No server? Look around first</h3>
+              <p><strong>Preview</strong> sample chats read-only, or make a <strong>local account</strong> on this device with Yapp Bot to play against.</p>
+            </div>
+            <div class="mini-local" aria-hidden="true">
+              <span class="local-avatar">C</span>
+              <div><strong>Casey</strong><small>local account · Yapp Bot</small></div>
             </div>
           </article>
 
@@ -283,7 +342,7 @@
           <h2>Peek the app.</h2>
           <p class="section-lead">
             Every frame below is a real capture from the running Yapp app — desktop 1440 × 900 and phone 390 × 844. No mockups,
-            no renders. Drag, swipe or use ← → to flip through all <span data-shot-count>15</span>.
+            no renders, and none from the old demo-account build. Drag, swipe or use ← → to flip through all <span data-shot-count>28</span>.
           </p>
         </div>
 
@@ -309,8 +368,8 @@
           <p class="kicker"><span>04</span> Platforms</p>
           <h2>Yapp where you already are.</h2>
           <p class="section-lead">
-            Two platforms are ready to use today. Three more are on the workbench — clearly marked, with no fake download
-            buttons.
+            Two platforms are ready to use today — a web app and a sideload APK that can host the server itself. Three more are
+            on the workbench, clearly marked, with no fake download buttons.
           </p>
         </div>
 
@@ -325,13 +384,14 @@
             <h3>Web app</h3>
             <p class="plat-sub">Any modern browser · installable PWA</p>
             <p class="plat-copy">
-              The full Yapp experience — chats, calls, stories, polls and invite QR. Add it to your home screen or desktop
-              dock and it behaves like a native app. Works on Wi-Fi from any phone browser too (HTTPS for mic &amp; camera).
+              The full Yapp experience — encrypted chats, photos and video, custom stickers, games, calls, stories, polls
+              and invite QR. Add it to your home screen or desktop dock and it behaves like a native app. No demo accounts: sign
+              up, preview sample chats read-only, or make a local account on the device.
             </p>
             <ul class="plat-facts">
               <li>Chrome, Edge, Firefox, Safari</li>
               <li>Installable PWA</li>
-              <li>Hosted by your own <code>npm start</code></li>
+              <li>Talks to your own <code>npm start</code> — or a friend’s server</li>
             </ul>
             <div class="plat-actions">
               <a class="btn btn-lime" href="./" data-app-link>
@@ -349,15 +409,16 @@
               <span class="badge badge-live"><i></i> Available now</span>
             </div>
             <h3>Android</h3>
-            <p class="plat-sub">Sideload APK · <span data-apk-size>APK</span> · Android 7.0+ (API 24)</p>
+            <p class="plat-sub">Sideload APK · <span data-apk-size>APK</span> · version 0.2.0 · Android 7.0+ (API 24)</p>
             <p class="plat-copy">
-              A featherweight WebView shell around the same Yapp UI, package <code>app.yapp.mobile</code>. Paste your server
-              address once, sign in, and yap. Asks only for internet, microphone and camera — nothing else.
+              The Yapp UI in a WebView shell, package <code>app.yapp.mobile</code> — <strong>plus a server inside the app</strong>.
+              Paste a friend’s server address, or tap <strong>Start server on this phone</strong> and host everyone yourself with
+              no laptop. Pick photos and videos with Android’s file picker, make stickers, play games, call from the app.
             </p>
             <ul class="plat-facts">
               <li>Debug-signed sideload build</li>
-              <li>Voice notes + voice/video calls</li>
-              <li>No QR scanner — paste the invite link</li>
+              <li>Hosts the server on the phone (foreground service)</li>
+              <li>Permissions: internet, microphone, camera, notifications, wake lock</li>
             </ul>
             <div class="plat-actions">
               <a class="btn btn-lime" href="./downloads/yapp-mobile.apk" download data-apk-link>
@@ -435,8 +496,9 @@
           <p class="kicker"><span>05</span> Self-host</p>
           <h2>Your server. Your data.<br />One command.</h2>
           <p class="section-lead">
-            Yapp is a single Node process: Express API, WebSocket hub, SQLite database and the static front ends. No Docker,
-            no Redis, no cloud account.
+            Yapp is a single Node process on a laptop or desktop: API, WebSocket hub, SQLite database and the static front ends.
+            No Docker, no Redis, no cloud account. Prefer no computer at all? The Android app runs a port of the same server on
+            the phone.
           </p>
         </div>
 
@@ -456,7 +518,7 @@
 <span class="c-p">$</span> YAPP_TLS=1 npm start    <span class="c-c"># HTTPS + LAN invite QR for phones</span>
 <span class="c-p">$</span> npm run site           <span class="c-c"># build this 3D site → preview on :5174</span>
 <span class="c-p">$</span> npm run check          <span class="c-c"># typecheck + server test suite</span></pre>
-            <p class="terminal-out"><span class="c-g">▸</span> Yapp server listening on http://localhost:8787<br /><span class="c-g">▸</span> Invite link for your squad: http://192.168.1.8:8787 <span class="c-c"># + terminal QR</span></p>
+            <p class="terminal-out"><span class="c-g">▸</span> Yapp server listening on http://localhost:8787<br /><span class="c-g">▸</span> Invite link for your squad: http://192.168.1.8:8787 <span class="c-c"># + terminal QR</span><br /><span class="c-g">▸</span> No computer? Android app → Me → Server connection → Start server on this phone</p>
           </div>
 
           <ul class="host-points">
@@ -466,15 +528,15 @@
             </li>
             <li>
               <span class="host-num">02</span>
-              <div><strong>Snapshot up and running.</strong> Demo accounts (Maya, Zane, Ivy, Theo, Nova · PIN <code>1234</code>) seed on first start so you can try calls between two browser windows right away.</div>
+              <div><strong>A clean first start.</strong> No demo accounts, no sample squad. Open the server, hit <strong>Sign up</strong>, and open a second browser window to add a friend — or start with <code>YAPP_DEMO=1</code> if you want the old sample yappers (PIN <code>1234</code>).</div>
             </li>
             <li>
               <span class="host-num">03</span>
-              <div><strong>Security, stated plainly.</strong> No end-to-end encryption for chats. Call media is DTLS-SRTP between peers. Plain HTTP unless you turn on <code>YAPP_TLS=1</code> (self-signed) or put a reverse proxy in front.</div>
+              <div><strong>Security, stated plainly.</strong> DM and squad text, polls, photos, videos and stickers are end-to-end encrypted on the device (P-256 ECDH + AES-256-GCM). Not covered: voice notes, game moves, stories, reactions and metadata — and the PIN-encrypted key backup is only as strong as your PIN. Plain HTTP unless you turn on <code>YAPP_TLS=1</code> (self-signed) or put a reverse proxy in front.</div>
             </li>
             <li>
               <span class="host-num">04</span>
-              <div><strong>MIT licensed, original code.</strong> No WhatsApp code, assets or branding — just an honest self-hosted messenger.</div>
+              <div><strong>MIT licensed, original code.</strong> No WhatsApp code, assets or branding — just an honest self-hosted messenger. Messages live as ciphertext in SQLite; media as encrypted blobs.</div>
             </li>
           </ul>
         </div>
@@ -489,27 +551,35 @@
         <div class="faq-grid">
           <details open>
             <summary>Is Yapp end-to-end encrypted?<span class="plus" aria-hidden="true"></span></summary>
-            <p>No — and it doesn’t pretend to be. Messages and voice notes are stored in plaintext in SQLite on your server, and transport is plain HTTP/WS unless you enable <code>YAPP_TLS=1</code> or use a reverse proxy. Call <em>media</em> is WebRTC (DTLS-SRTP, peer-to-peer, never through the server), but Yapp doesn’t verify fingerprints on top.</p>
+            <p><strong>Yes, for the chats that matter most — with stated limits.</strong> DM and squad text, polls, photos, videos and custom stickers are encrypted on your device with P-256 ECDH, HKDF-SHA256 and AES-256-GCM; the server stores only ciphertext and encrypted blobs. <strong>Not encrypted:</strong> voice notes, Tic-Tac-Toe and Connect Four moves, stories, reactions, and metadata such as who talks to whom and when. The private key lives in this browser’s storage and the server keeps a backup locked with your PIN — a 4–8 digit PIN can be brute-forced offline, so treat Yapp as a careful self-hosted prototype, not an audited messenger. Transport is plain HTTP/WS unless you enable <code>YAPP_TLS=1</code> or use a reverse proxy. Call <em>media</em> is WebRTC (DTLS-SRTP, peer-to-peer, never through the server), but Yapp doesn’t verify fingerprints on top.</p>
+          </details>
+          <details>
+            <summary>Are there demo accounts? How do I sign in?<span class="plus" aria-hidden="true"></span></summary>
+            <p>No. A fresh server starts empty and the sign-in screen never lists accounts. On <strong>Sign up</strong> you pick a display name, a handle like <code>@maya</code> and a 4–8 digit PIN, and you’re in — then find friends with <strong>New chat</strong>. The old sample squad (Maya, Zane, Ivy, Theo, Nova · PIN <code>1234</code>) only appears if a host explicitly runs <code>YAPP_DEMO=1</code>. Without any server you can still <strong>Preview with sample chats</strong> (read-only, nothing saved) or <strong>Make a local account</strong> on the device and play Yapp Bot.</p>
+          </details>
+          <details>
+            <summary>Can my phone run Yapp without a laptop?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Yes, with the Android app. In <strong>Me → Server connection</strong> tap <strong>Start server on this phone</strong>: a pure-Java port of the Node server runs as a foreground service with its own SQLite database, and it keeps answering with the screen off. Everyone on the same Wi-Fi or hotspot opens <code>http://&lt;phone-ip&gt;:port</code> in a browser or the app. It’s plain HTTP: chatting, photos, stickers, polls, games, stories and encryption work everywhere, but voice notes and calls from <em>other</em> phones’ browsers need HTTPS — on the hosting phone itself they work in the app. The LAN address only exists while the phone is on Wi-Fi or a hotspot.</p>
           </details>
           <details>
             <summary>Do calls work over the internet?<span class="plus" aria-hidden="true"></span></summary>
-            <p>Not yet. There are no STUN or TURN servers, so both people need to be on the same Wi-Fi or hotspot (and the network must allow device-to-device traffic). That’s also what makes calls work with zero internet.</p>
+            <p>Not yet. There are no STUN or TURN servers, so both people need to be on the same Wi-Fi or hotspot (and the network must allow device-to-device traffic). That’s also what makes calls work with zero internet. For group calls, every online member of the squad is rung and joins as a mesh peer.</p>
           </details>
           <details>
-            <summary>Why can’t my phone do voice notes or calls?<span class="plus" aria-hidden="true"></span></summary>
-            <p>Browsers only give a page the microphone and camera over HTTPS (or localhost). Start the host with <code>YAPP_TLS=1 npm start</code>, accept the self-signed certificate warning once, and use the <code>https://</code> invite link. The Android APK loads its UI from local assets, so it isn’t blocked by the page’s HTTP origin.</p>
+            <summary>Why can’t my phone browser do voice notes or calls?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Browsers only give a page the microphone and camera over HTTPS (or localhost). Start the Node host with <code>YAPP_TLS=1 npm start</code>, accept the self-signed certificate warning once, and use the <code>https://</code> invite link. The Android app loads its UI from local <code>file://</code> assets, which is a secure context, so capture works there even against a plain <code>http://</code> LAN or phone-hosted server.</p>
+          </details>
+          <details>
+            <summary>What does Offline mode actually do?<span class="plus" aria-hidden="true"></span></summary>
+            <p><strong>Server Offline mode</strong> is for hangouts with no internet: one host — a laptop, a computer or an Android phone — runs Yapp and everyone joins over the same Wi-Fi or hotspot. Flipping the switch in <strong>Me</strong> is server-wide and voice/call only: voice notes and calls are refused for everyone, live calls end, while text, photos, videos, stickers, polls, reactions, games, stories and encryption keep working. There is no separate “offline on this device” sandbox any more — that’s now the <strong>local account</strong> and <strong>preview</strong> modes, and the phone-hosted server.</p>
           </details>
           <details>
             <summary>When do Windows, Linux and macOS arrive?<span class="plus" aria-hidden="true"></span></summary>
             <p>They’re upcoming and there’s no promised date. The Web app and the Android APK are the two available platforms today. Until desktop builds exist, the web app works in any modern desktop browser.</p>
           </details>
           <details>
-            <summary>What does Offline mode actually do?<span class="plus" aria-hidden="true"></span></summary>
-            <p>There are two flavours. <strong>Server Offline mode</strong> is a server-wide voice/call switch, not a network firewall: with it on, voice notes and calls are refused, call buttons disappear, and live calls end immediately, while text, stickers, polls, reactions and stories keep working. <strong>Offline on this device</strong> (in the Android app or any browser, under Connection) needs no computer or Wi-Fi at all: chats, polls, reactions, stories and your profile are stored on the phone and voice notes and calls stay off. It is a single-phone space — talking to other people still needs one host running Yapp on the same network.</p>
-          </details>
-          <details>
             <summary>Is there an official app store listing?<span class="plus" aria-hidden="true"></span></summary>
-            <p>No. Android is a debug-signed sideload APK (~473 KB) you install yourself. You may need to allow “install unknown apps” for your browser or file manager.</p>
+            <p>No. Android is a debug-signed sideload APK (<span data-apk-size>APK</span>) you install yourself. You may need to allow “install unknown apps” for your browser or file manager. The app is self-hosted software — there is no analytics, no ads and no account on anyone else’s server.</p>
           </details>
         </div>
       </section>

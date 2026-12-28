@@ -1,8 +1,8 @@
 {
   "apk": {
     "file": "downloads/yapp-mobile.apk",
-    "bytes": 481585,
-    "sha256": "e0410242b4329b15ae47c4715a8a0569fd4e974d39368da7c72ccbfb7ea97c77"
+    "bytes": 563505,
+    "sha256": "61491a0e303dd23b47c6d1c834807a28acac5ee9e047e4920c7134be3aea3b4e"
   },
-  "shots": 18
+  "shots": 28
 }
