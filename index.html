@@ -16,8 +16,8 @@
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <title>Yapp — less lurking, more yapping.</title>
-    <script type="module" crossorigin src="./assets/index-D1-oKFat.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DxnH3LiX.css">
+    <script type="module" crossorigin src="./assets/index-Dg0WFgl-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BfztVVwz.css">
   </head>
   <body>
     <!-- ░░ fixed WebGL layer ░░ -->
@@ -49,6 +49,7 @@
         <a href="#gallery">Screenshots</a>
         <a href="#platforms">Platforms</a>
         <a href="#selfhost">Self-host</a>
+        <a href="#support">Support</a>
       </nav>
       <div class="nav-cta">
         <a class="btn btn-ghost btn-sm" href="#platforms">Get the app</a>
@@ -436,16 +437,18 @@
               <span class="badge badge-live"><i></i> Available now</span>
             </div>
             <h3>Android</h3>
-            <p class="plat-sub">Sideload APK · <span data-apk-size>APK</span> · version 0.3.4 · Android 7.0+ (API 24)</p>
+            <p class="plat-sub">Sideload APK · <span data-apk-size>APK</span> · version 0.4.0 · Android 7.0+ (API 24)</p>
             <p class="plat-copy">
               The Yapp UI in a WebView shell, package <code>app.yapp.mobile</code> — <strong>plus a server inside the app</strong>.
               Paste a friend’s server address, or tap <strong>Start server on this phone</strong> and host everyone yourself with
-              no laptop. Pick photos and videos with Android’s file picker, make stickers, play games, call from the app.
+              no laptop. Pick photos and videos with Android’s file picker, make stickers, play games, call from the app — and
+              <strong>it updates itself</strong>: when a new version is out, a banner inside the app offers a one-tap update
+              instead of downloading the APK again.
             </p>
             <ul class="plat-facts">
-              <li>Debug-signed sideload build</li>
+              <li>Debug-signed sideload build — updates in the app</li>
               <li>Hosts the server on the phone (foreground service)</li>
-              <li>Permissions: internet, microphone, camera, notifications, wake lock</li>
+              <li>Permissions: internet, microphone, camera, notifications, wake lock, install updates</li>
             </ul>
             <div class="plat-actions">
               <a class="btn btn-lime" href="./downloads/yapp-mobile.apk" download data-apk-link>
@@ -611,6 +614,52 @@
         </div>
       </section>
 
+      <!-- ░░ support Yapp ░░ -->
+      <section class="section support" id="support" data-scene="support">
+        <div class="section-head">
+          <p class="kicker"><span>07</span> Support Yapp</p>
+          <h2>Free, ad-free, and powered by people.</h2>
+          <p class="section-lead">
+            Yapp has no ads, no tracking and no paid plans. If you would like to sponsor it, your donation goes towards
+            keeping the server running and getting Yapp onto the Play Store.
+            <strong>Supporters can get their name listed on this page.</strong>
+          </p>
+        </div>
+
+        <div class="support-grid">
+          <article class="support-card support-donate">
+            <p class="support-label">Donate with UPI</p>
+            <div class="upi-pill">
+              <code class="upi-id" data-upi-id>djshonshyjo@fam</code>
+              <button type="button" class="copy-btn" data-copy-upi aria-label="Copy UPI ID">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15" /></svg>
+                <span data-copy-upi-label>Copy</span>
+              </button>
+            </div>
+            <a class="btn btn-lime" href="upi://pay?pa=djshonshyjo%40fam&amp;pn=Yapp&amp;cu=INR">
+              Donate with UPI
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
+            </a>
+            <ul class="support-points">
+              <li><strong>UPI only.</strong> On a phone the button opens GPay, PhonePe, Paytm or any UPI app with the payee filled in. On a desktop, copy the ID into your UPI app.</li>
+              <li><strong>Nothing is locked behind it.</strong> Donations are voluntary — every feature of Yapp stays free.</li>
+              <li><strong>Want your name here?</strong> Put your name (or @handle) in the payment note and it gets added to the supporters list beside this card.</li>
+            </ul>
+          </article>
+
+          <article class="support-card support-wall">
+            <p class="support-label">Supporters</p>
+            <ul class="supporters" data-supporters>
+              <li class="supporter is-empty">No supporters listed yet — be the first!</li>
+            </ul>
+            <p class="support-note">
+              Names are added by hand from payment notes, and only when you put your name there on purpose. Thank you for
+              keeping Yapp alive. 💚
+            </p>
+          </article>
+        </div>
+      </section>
+
       <!-- ░░ final CTA ░░ -->
       <section class="finale" data-scene="finale">
         <div class="finale-glow" aria-hidden="true"></div>
@@ -641,6 +690,7 @@
         <a href="#gallery">Screenshots</a>
         <a href="#platforms">Platforms</a>
         <a href="#selfhost">Self-host</a>
+        <a href="#support">Support Yapp</a>
         <a href="#faq">FAQ</a>
       </nav>
       <p class="footer-fine">
