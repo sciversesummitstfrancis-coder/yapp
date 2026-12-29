@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="referrer" content="no-referrer" />
+<title>Connecting YouTube to Yapp…</title>
+<style>
+  html, body { height: 100%; margin: 0; background: #09090e; color: #f2efff;
+    font-family: system-ui, -apple-system, sans-serif; }
+  main { min-height: 100%; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; gap: 10px; padding: 24px; text-align: center; }
+  .word { font-size: 40px; font-weight: 800; letter-spacing: -1.5px; }
+  .word i { color: #d8ff3e; font-style: normal; }
+  h1 { font-size: 20px; margin: 8px 0 0; font-weight: 700; }
+  p { color: #a6a3b8; max-width: 360px; line-height: 1.5; margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <div class="word">yapp<i>.</i></div>
+  <h1>Connecting your account…</h1>
+  <p id="status">Finding the current Yapp server…</p>
+</main>
+<script>
+// Stable Google OAuth redirect URI. Google sends the code here; this page reads
+// the current public server address from server.json and forwards the callback
+// there, so the Google console never has to change when the tunnel restarts.
+(async () => {
+  const status = document.getElementById('status');
+  try {
+    const res = await fetch('./server.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) throw new Error('manifest unavailable');
+    const data = await res.json();
+    const base = String(data.url || '').trim().replace(/\/+$/, '');
+    if (!/^https:\/\/[^\s]+$/i.test(base)) throw new Error('invalid server url');
+    status.textContent = 'Opening Yapp…';
+    location.replace(base + '/api/youtube/callback' + location.search);
+  } catch {
+    status.textContent = 'Could not find the current Yapp server. Open Yapp and try connecting again.';
+  }
+})();
+</script>
+</body>
+</html>
